@@ -1,0 +1,17 @@
+# libfw — brand assets
+
+Official logos for the **libfw** organization.
+
+<img src="avatar/libfw.png" width="160" alt="libfw">
+
+## Formats
+
+- **SVG** — `svg/color`, `svg/white` (white, transparent), `svg/black` (black, transparent)
+- **PNG** 16→1024 px, 3 variants — `png/<variant>/<size>/`
+- **JPG** (color, white background) — `jpg/<size>/`
+- **ICO** (Windows) — `ico/`
+- **ICNS** (macOS) — `icns/`
+- **GitHub avatar** 512 px — `avatar/`
+
+---
+*Auto-generated assets — rounded square badge, line glyph, color / white / black variants.*
